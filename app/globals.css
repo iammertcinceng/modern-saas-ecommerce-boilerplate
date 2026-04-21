@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Font imports or resets can be here */
+
+:root {
+  /* Radii */
+  --radius: 0.75rem;
+
+  /* Light Theme Tokens - Professional Orange/Slate */
+  --background: #ffffff;
+  --foreground: #020617; /* Slate 950 */
+  --primary: #ea580c; /* Orange 600 */
+  --primary-foreground: #ffffff;
+  --accent: #f97316; /* Orange 500 */
+  --accent-foreground: #ffffff;
+  --border: #e2e8f0; /* Slate 200 */
+
+  /* Status */
+  --success: #10b981;
+  --error: #ef4444;
+  --warning: #f59e0b;
+
+  /* Surfaces */
+  --card: #f8fafc; /* Slate 50 */
+  --popover: #ffffff;
+  --popover-foreground: #020617;
+  --input: #f8fafc;
+  --input-background: #ffffff;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+
+  /* Gradients */
+  --bg-gradient-start: #fff7ed; /* Orange 50 */
+  --bg-gradient-end: #f8fafc; /* Slate 50 */
+}
+
+.dark {
+  /* Dark Theme Tokens - Professional Slate/Orange */
+  --background: #020617; /* Slate 950 */
+  --foreground: #f8fafc; /* Slate 50 */
+  --primary: #f97316; /* Orange 500 */
+  --primary-foreground: #ffffff;
+  --accent: #fdba74; /* Orange 300 */
+  --accent-foreground: #020617;
+  --border: rgba(255, 255, 255, 0.1);
+
+  /* Status */
+  --success: #10b981;
+  --error: #ef4444;
+  --warning: #f59e0b;
+
+  /* Surfaces (glass-like) */
+  --card: rgba(255, 255, 255, 0.03);
+  --popover: #020617;
+  --popover-foreground: #f8fafc;
+  --input: rgba(255, 255, 255, 0.03);
+  --input-background: #020617;
+  --muted: #0f172a;
+  --muted-foreground: #94a3b8;
+
+  /* Gradients */
+  --bg-gradient-start: #020617;
+  --bg-gradient-end: #0f172a;
+}
+
+@layer base {
+  body {
+    background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    @apply bg-[var(--background)] text-[var(--foreground)] antialiased;
+  }
+}
